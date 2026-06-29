@@ -1,0 +1,11 @@
+# APPLE GAMING FF Free Fire Bot Credentials
+# Fill in your Free Fire account credentials below
+
+# Format 1: Comma-separated (RECOMMENDED)
+uid=5376853783,password=D17175582EED8D55E294A97C2079F73B60923DA9EAD24D18C92231DB10E41982
+
+# OR Format 2: Line-separated
+# uid: 5376853783
+# password: D17175582EED8D55E294A97C2079F73B60923DA9EAD24D18C92231DB10E41982
+
+# Save this file and restart the bot
